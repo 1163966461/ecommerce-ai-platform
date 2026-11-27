@@ -1,0 +1,23 @@
+# 基础依赖（纯 wheel 安装，兼容 32 位 Python / 低版本 pip）
+fastapi
+uvicorn
+SQLAlchemy
+PyMySQL
+cryptography
+python-dotenv
+httpx
+
+# 大模型调用（智谱 GLM，OpenAI 兼容接口）
+openai
+
+# Agent 编排 Harness（LangGraph 状态图 + LangChain 核心）
+# 注意：langgraph 要求 Python >= 3.10，故后端最低版本为 Python 3.10
+langgraph
+langchain-core
+
+# 可选：MCP 官方 SDK。仅接入外部 stdio / sse MCP 服务器时需要；
+# 未安装时内置 in-process 服务器与图执行不受影响（Harness 自动降级）。
+# mcp
+
+# 说明：若在 64 位环境部署，可改用 uvicorn[standard] 获得更高性能；
+# SQLAlchemy 在部分平台需 greenlet（异步功能才必需，本项目未使用异步 ORM）。
