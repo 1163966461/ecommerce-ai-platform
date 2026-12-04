@@ -47,7 +47,7 @@ venv\Scripts\activate        # Windows
 pip install -r requirements.txt
 
 # 2. 创建数据库（MySQL 中执行）
-# CREATE DATABASE kuaishou_ai DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+# CREATE DATABASE ecommerce_ai DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 
 # 3. 配置连接
 copy .env.example .env       # 修改 DATABASE_URL 中的账号密码
@@ -109,7 +109,7 @@ python -m tests.modules_test   # prompt / skill / MCP 三模块（106 条断言�
   `GET /api/system/capabilities`。
 - **工具**：7 个纯函数工具（`build_audience`、`category_benchmark`、`generate_creatives`、
   `get_products`、`rank_products`、`estimate_roi`、`plan_bidding`）经内置 MCP 服务器
-  `kuaishou-platform` 暴露，运行时数据由路由层通过 `context` 注入，工具层不直连数据库。
+  `ecommerce-platform` 暴露，运行时数据由路由层通过 `context` 注入，工具层不直连数据库。
 
 ## 前端联调
 

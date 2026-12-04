@@ -47,7 +47,7 @@ onMounted(load);
           <Megaphone class="h-5 w-5 text-white" />
         </div>
         <div>
-          <h1 class="text-xl font-bold text-white">磁力金牛 AI 投放中枢</h1>
+          <h1 class="text-xl font-bold text-white">智能投放中枢</h1>
           <p class="text-sm text-zinc-500">四大 Agent 协同，智能广告投放决策系统</p>
         </div>
       </div>
@@ -84,7 +84,7 @@ onMounted(load);
             <defs>
               <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.4" />
-                <stop offset="50%" stop-color="#FF4906" stop-opacity="0.6" />
+                <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.6" />
                 <stop offset="100%" stop-color="#10B981" stop-opacity="0.4" />
               </linearGradient>
             </defs>
@@ -134,7 +134,7 @@ onMounted(load);
           <h2 class="text-sm font-semibold text-white">投放计划</h2>
           <button
             type="button"
-            class="rounded-lg bg-[#FF4906] px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[#E64005]"
+            class="rounded-lg bg-[#4F46E5] px-3 py-1.5 text-xs font-medium text-white transition-colors hover:bg-[#4338CA]"
           >
             新建计划
           </button>

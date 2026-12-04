@@ -13,7 +13,7 @@ import tempfile
 # 必须在导入 app 之前设置，否则会连 MySQL
 # 每次运行使用独立的临时数据库，避免历史数据干扰断言
 if "DATABASE_URL" not in os.environ:
-    _tmp_db = os.path.join(tempfile.gettempdir(), f"kwai_smoke_{os.getpid()}.db")
+    _tmp_db = os.path.join(tempfile.gettempdir(), f"ecom_smoke_{os.getpid()}.db")
     os.environ["DATABASE_URL"] = f"sqlite:///{_tmp_db}"
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -51,7 +51,7 @@ check(
 r = client.get("/api/products?id=p001")
 check(
     "GET /api/products?id=p001",
-    r.status_code == 200 and r.json()["data"]["name"].startswith("快手精选"),
+    r.status_code == 200 and r.json()["data"]["name"].startswith("平台精选"),
 )
 
 # 3. 商品不存在

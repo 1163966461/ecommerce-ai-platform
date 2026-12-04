@@ -150,7 +150,7 @@ def build_platform_server() -> MCPLocalServer:
     server = MCPLocalServer(
         MCPServerSpec(
             name=PLATFORM_SERVER_NAME,
-            title="快手电商平台工具服务",
+            title="电商平台工具服务",
             version="1.0.0",
             transport="in-process",
             description=(

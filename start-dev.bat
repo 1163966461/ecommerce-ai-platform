@@ -1,7 +1,7 @@
 @echo off
 setlocal
 rem =====================================================
-rem  Kuaishou AI Platform - Start Backend + Frontend
+rem  Ecommerce AI Platform - Start Backend + Frontend
 rem  Backend : FastAPI  http://localhost:8000  (/docs)
 rem  Frontend: Vite     http://localhost:3000
 rem  Close the service window to stop that service.
@@ -18,10 +18,10 @@ for %%p in (8000 3000) do (
 cd /d "%~dp0"
 
 echo [1/2] Starting backend FastAPI on :8000 ...
-start "kwai-backend" cmd /k "cd /d %~dp0backend && python -m uvicorn app.main:app --reload --port 8000"
+start "ecom-backend" cmd /k "cd /d %~dp0backend && python -m uvicorn app.main:app --reload --port 8000"
 
 echo [2/2] Starting frontend Vite on :3000 ...
-start "kwai-frontend" cmd /k "cd /d %~dp0frontend && npm run dev"
+start "ecom-frontend" cmd /k "cd /d %~dp0frontend && npm run dev"
 
 echo.
 echo Both services started in separate windows:

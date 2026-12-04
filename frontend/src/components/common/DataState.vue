@@ -17,7 +17,7 @@ defineProps<{
     v-if="loading"
     class="flex flex-col items-center justify-center rounded-xl border border-white/[0.06] bg-[#141420] py-20"
   >
-    <Loader2 class="h-8 w-8 animate-spin text-[#FF4906]" />
+    <Loader2 class="h-8 w-8 animate-spin text-[#4F46E5]" />
     <p class="mt-4 text-sm text-zinc-500">{{ loadingText || '正在加载后端数据…' }}</p>
   </div>
 

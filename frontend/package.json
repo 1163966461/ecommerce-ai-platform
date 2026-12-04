@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "快手电商AI平台 · Vue 3 前端",
+  "description": "电商AI平台 · Vue 3 前端",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

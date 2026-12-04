@@ -25,12 +25,12 @@ from app.models import (
 MOCK_PRODUCTS = [
     {
         "id": "p001",
-        "name": "快手精选 无线蓝牙耳机 Pro",
+        "name": "平台精选 无线蓝牙耳机 Pro",
         "image": "https://picsum.photos/seed/earbuds/400/400",
         "price": 199,
         "original_price": 399,
         "category": "数码配件",
-        "brand": "快手精选",
+        "brand": "平台精选",
         "rating": 4.8,
         "review_count": 12580,
         "sales_count": 85000,
@@ -43,7 +43,7 @@ MOCK_PRODUCTS = [
             "充电接口": "Type-C",
         },
         "tags": ["爆款", "限时折扣", "AI推荐"],
-        "shop": "快手精选官方旗舰店",
+        "shop": "平台精选官方旗舰店",
     },
     {
         "id": "p002",
@@ -932,7 +932,7 @@ MOCK_PRICE_ALERTS = [
     {
         "id": "pa001",
         "product_id": "p001",
-        "product_name": "快手精选 无线蓝牙耳机 Pro",
+        "product_name": "平台精选 无线蓝牙耳机 Pro",
         "product_image": "https://picsum.photos/seed/earbuds/200/200",
         "current_price": 199,
         "target_price": 179,

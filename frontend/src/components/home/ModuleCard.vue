@@ -43,13 +43,13 @@ defineProps<{
           :key="f.label"
           class="flex items-center gap-2 rounded-lg bg-white/[0.03] px-3 py-2 text-xs text-zinc-400 transition-colors group-hover:text-zinc-300"
         >
-          <component :is="f.icon" class="h-3.5 w-3.5 text-[#FF4906]/70" />
+          <component :is="f.icon" class="h-3.5 w-3.5 text-[#4F46E5]/70" />
           <span>{{ f.label }}</span>
         </div>
       </div>
 
       <div
-        class="mt-5 flex items-center gap-1 text-sm font-medium text-[#FF4906] opacity-0 transition-opacity group-hover:opacity-100"
+        class="mt-5 flex items-center gap-1 text-sm font-medium text-[#4F46E5] opacity-0 transition-opacity group-hover:opacity-100"
       >
         进入模块
         <ArrowUpRight class="h-4 w-4" />

@@ -32,7 +32,7 @@ const navGroups = [
     ],
   },
   {
-    label: '磁力金牛 AI 投放',
+    label: '智能投放',
     items: [
       { label: '投放中枢', href: '/ad-center', icon: LayoutDashboard },
       { label: 'Agent 管理', href: '/ad-center/agents', icon: Brain },
@@ -61,12 +61,12 @@ const collapsed = ref(false);
     <!-- Logo -->
     <div class="flex h-16 items-center gap-3 border-b border-white/[0.06] px-4">
       <div
-        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#FF4906] to-[#FF7A3D]"
+        class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-br from-[#4F46E5] to-[#7C3AED]"
       >
         <Zap class="h-5 w-5 text-white" />
       </div>
       <div v-if="!collapsed" class="overflow-hidden">
-        <h1 class="truncate text-sm font-semibold text-white">快手电商 AI</h1>
+        <h1 class="truncate text-sm font-semibold text-white">电商 AI</h1>
         <p class="truncate text-[10px] text-zinc-500">智能商业平台</p>
       </div>
     </div>
@@ -89,14 +89,14 @@ const collapsed = ref(false);
               cn(
                 'flex items-center gap-3 rounded-lg px-3 py-2 text-sm transition-all duration-150',
                 route.path === item.href
-                  ? 'bg-[#FF4906]/10 text-[#FF4906]'
+                  ? 'bg-[#4F46E5]/10 text-[#4F46E5]'
                   : 'text-zinc-400 hover:bg-white/[0.04] hover:text-zinc-200'
               )
             "
           >
             <component
               :is="item.icon"
-              :class="cn('h-4 w-4 shrink-0', route.path === item.href && 'text-[#FF4906]')"
+              :class="cn('h-4 w-4 shrink-0', route.path === item.href && 'text-[#4F46E5]')"
             />
             <span v-if="!collapsed" class="truncate">{{ item.label }}</span>
           </RouterLink>

@@ -119,7 +119,7 @@ const onKeyDown = (e: KeyboardEvent) => {
     <div class="border-b border-white/[0.06] bg-[#0D0D14] px-6 py-4">
       <div class="flex items-center gap-3">
         <div
-          class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#FF4906] to-[#FF7A3D]"
+          class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#4F46E5] to-[#7C3AED]"
         >
           <ShoppingBag class="h-5 w-5 text-white" />
         </div>
@@ -187,7 +187,7 @@ const onKeyDown = (e: KeyboardEvent) => {
           v-for="q in quickQuestions"
           :key="q"
           :disabled="isLoading"
-          class="shrink-0 rounded-full border border-white/[0.06] bg-white/[0.02] px-3 py-1.5 text-xs text-zinc-400 transition-colors hover:border-[#FF4906]/30 hover:text-zinc-200 disabled:opacity-50"
+          class="shrink-0 rounded-full border border-white/[0.06] bg-white/[0.02] px-3 py-1.5 text-xs text-zinc-400 transition-colors hover:border-[#4F46E5]/30 hover:text-zinc-200 disabled:opacity-50"
           @click="handleSend(q)"
         >
           {{ q }}
@@ -203,13 +203,13 @@ const onKeyDown = (e: KeyboardEvent) => {
           :value="input"
           placeholder="输入您的问题，如：帮我推荐一款蓝牙耳机..."
           :disabled="isLoading"
-          class="flex-1 rounded-xl border border-white/[0.08] bg-[#1E1E2E] px-4 py-3 text-sm text-white placeholder:text-zinc-600 focus:border-[#FF4906]/50 focus:outline-none focus:ring-1 focus:ring-[#FF4906]/20"
+          class="flex-1 rounded-xl border border-white/[0.08] bg-[#1E1E2E] px-4 py-3 text-sm text-white placeholder:text-zinc-600 focus:border-[#4F46E5]/50 focus:outline-none focus:ring-1 focus:ring-[#4F46E5]/20"
           @input="onInputChange"
           @keydown="onKeyDown"
         />
         <button
           :disabled="!input.trim() || isLoading"
-          class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#FF4906] text-white transition-all hover:bg-[#E64005] disabled:opacity-40 disabled:hover:bg-[#FF4906]"
+          class="flex h-11 w-11 items-center justify-center rounded-xl bg-[#4F46E5] text-white transition-all hover:bg-[#4338CA] disabled:opacity-40 disabled:hover:bg-[#4F46E5]"
           @click="handleSend()"
         >
           <Send class="h-4 w-4" />

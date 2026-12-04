@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory, type RouteRecordRaw } from 'vue-router';
 
-const APP_TITLE = '快手电商AI';
+const APP_TITLE = '电商AI';
 
 const routes: RouteRecordRaw[] = [
   {

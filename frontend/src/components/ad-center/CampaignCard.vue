@@ -80,7 +80,7 @@ const metricItems = computed<{ label: string; value: string; icon: Component }[]
                 ? 'bg-red-500'
                 : budgetPercent > 70
                   ? 'bg-yellow-500'
-                  : 'bg-[#FF4906]'
+                  : 'bg-[#4F46E5]'
             )
           "
           :style="{ width: budgetPercent + '%' }"

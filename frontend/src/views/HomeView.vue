@@ -67,7 +67,7 @@ const activities = () => stats.value?.activities ?? [];
     <div class="mb-8">
       <h1 class="text-2xl font-bold text-white">欢迎回来</h1>
       <p class="mt-1 text-sm text-zinc-500">
-        快手电商 AI 智能商业平台 — 让 AI 驱动您的电商增长
+        电商 AI 智能商业平台 — 让 AI 驱动您的电商增长
       </p>
     </div>
 
@@ -132,7 +132,7 @@ const activities = () => stats.value?.activities ?? [];
               description="智能对话式选购，让每位用户都拥有专属购物顾问"
               href="/shopping-assistant"
               :icon="ShoppingBag"
-              gradient="bg-gradient-to-br from-[#FF4906] to-[#FF7A3D]"
+              gradient="bg-gradient-to-br from-[#4F46E5] to-[#7C3AED]"
               :features="[
                 { icon: MessageCircle, label: '对话选购' },
                 { icon: Bell, label: '降价提醒' },
@@ -141,7 +141,7 @@ const activities = () => stats.value?.activities ?? [];
               ]"
             />
             <ModuleCard
-              title="磁力金牛 AI 投放"
+              title="智能投放"
               description="四大 Agent 协同，构建智能广告投放决策系统"
               href="/ad-center"
               :icon="Megaphone"

@@ -40,12 +40,12 @@ onMounted(load);
 // 指标图标与配色（顺序对应后端 keyMetrics：总曝光 / 点击率 / GMV / ROI）
 const metricStyles: { icon: Component; color: string }[] = [
   { icon: markRaw(Eye), color: '#3B82F6' },
-  { icon: markRaw(MousePointerClick), color: '#FF4906' },
+  { icon: markRaw(MousePointerClick), color: '#4F46E5' },
   { icon: markRaw(DollarSign), color: '#10B981' },
   { icon: markRaw(TrendingUp), color: '#F59E0B' },
 ];
 
-const funnelColors = ['bg-blue-500', 'bg-[#FF4906]', 'bg-amber-500', 'bg-emerald-500'];
+const funnelColors = ['bg-blue-500', 'bg-[#4F46E5]', 'bg-amber-500', 'bg-emerald-500'];
 
 // 指标卡迷你趋势线：仅当后端提供了对应真实序列时才绘制
 const seriesFor = (key: string): number[] | null => {
@@ -56,7 +56,7 @@ const seriesFor = (key: string): number[] | null => {
 };
 
 const metricStyle = (index: number) =>
-  metricStyles[index] ?? { icon: markRaw(TrendingUp), color: '#FF4906' };
+  metricStyles[index] ?? { icon: markRaw(TrendingUp), color: '#4F46E5' };
 </script>
 
 <template>
@@ -143,7 +143,7 @@ const metricStyle = (index: number) =>
                       :class="
                         cn(
                           'h-full rounded transition-all flex items-center px-2',
-                          funnelColors[i] || 'bg-[#FF4906]'
+                          funnelColors[i] || 'bg-[#4F46E5]'
                         )
                       "
                       :style="{ width: Math.max(step.percent, 5) + '%', opacity: 1 - i * 0.15 }"
@@ -182,7 +182,7 @@ const metricStyle = (index: number) =>
                   <span class="w-12 text-[10px] text-zinc-500">{{ a.range }}</span>
                   <div class="flex-1 h-2 rounded-full bg-white/[0.04]">
                     <div
-                      class="h-full rounded-full bg-[#FF4906]"
+                      class="h-full rounded-full bg-[#4F46E5]"
                       :style="{ width: a.percent + '%' }"
                     />
                   </div>

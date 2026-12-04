@@ -137,4 +137,4 @@ Harness 自动降级为内置顺序执行器；未安装 `mcp` SDK 时外部 MCP
 
 ## 设计规范
 
-视觉规范见 `DESIGN.md`：主色为品牌橙 `#FF4906`（渐变至 `#FF7A3D`），整体暗色主题（背景 `#0A0A0F`，卡片 `#141420` / `#1E1E2E`），字体栈含 PingFang SC / Microsoft YaHei。
+视觉规范见 `DESIGN.md`：主色为品牌靛蓝 `#4F46E5`（渐变至 `#7C3AED`），整体暗色主题（背景 `#0A0A0F`，卡片 `#141420` / `#1E1E2E`），字体栈含 PingFang SC / Microsoft YaHei。

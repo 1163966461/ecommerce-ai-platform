@@ -241,7 +241,7 @@ async function executeGraph() {
       <div class="flex flex-wrap items-start justify-between gap-3">
         <div class="flex items-center gap-3">
           <div
-            class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#FF4906] to-[#FF7A3D]"
+            class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-[#4F46E5] to-[#7C3AED]"
           >
             <Workflow class="h-5 w-5 text-white" />
           </div>
@@ -297,7 +297,7 @@ async function executeGraph() {
         v-else-if="graphLoading"
         class="mt-4 flex items-center gap-2 py-6 text-xs text-zinc-500"
       >
-        <Loader2 class="h-4 w-4 animate-spin text-[#FF4906]" />
+        <Loader2 class="h-4 w-4 animate-spin text-[#4F46E5]" />
         正在加载后端编排拓扑…
       </div>
 
@@ -314,7 +314,7 @@ async function executeGraph() {
       <div class="mt-4 flex flex-wrap items-center gap-2 text-xs">
         <span class="rounded-md bg-white/[0.04] px-2.5 py-1 font-mono text-zinc-400">__start__</span>
         <ChevronRight class="h-3.5 w-3.5 text-zinc-600" />
-        <span class="rounded-md bg-[#FF4906]/10 px-2.5 py-1 font-mono text-[#FF7A3D]">
+        <span class="rounded-md bg-[#4F46E5]/10 px-2.5 py-1 font-mono text-[#7C3AED]">
           {{ supervisorNode?.node || 'supervisor' }}
         </span>
         <ChevronRight class="h-3.5 w-3.5 text-zinc-600" />
@@ -383,7 +383,7 @@ async function executeGraph() {
           :class="
             cn(
               'rounded-md px-2 py-1 text-[11px]',
-              chip.active ? 'bg-[#FF4906]/15 text-[#FF7A3D]' : 'bg-white/[0.04] text-zinc-400'
+              chip.active ? 'bg-[#4F46E5]/15 text-[#7C3AED]' : 'bg-white/[0.04] text-zinc-400'
             )
           "
         >
@@ -396,7 +396,7 @@ async function executeGraph() {
         <button
           type="button"
           :disabled="running"
-          class="flex items-center gap-1.5 rounded-lg bg-[#FF4906]/15 px-3 py-2 text-xs font-medium text-[#FF7A3D] transition-colors hover:bg-[#FF4906]/25 disabled:cursor-not-allowed disabled:opacity-60"
+          class="flex items-center gap-1.5 rounded-lg bg-[#4F46E5]/15 px-3 py-2 text-xs font-medium text-[#7C3AED] transition-colors hover:bg-[#4F46E5]/25 disabled:cursor-not-allowed disabled:opacity-60"
           @click="executeGraph"
         >
           <Loader2 v-if="running" class="h-3.5 w-3.5 animate-spin" />
@@ -447,7 +447,7 @@ async function executeGraph() {
         <div class="mt-3 space-y-1 rounded-lg bg-black/20 p-3 font-mono text-[10px] text-zinc-500">
           <div v-for="(evt, i) in runtime.timeline" :key="i" class="flex gap-2">
             <span class="shrink-0 text-zinc-600">{{ evt.ts.split('T')[1].slice(0, 8) }}</span>
-            <span class="shrink-0 text-[#FF7A3D]">{{ labelOf(evt.type) }}</span>
+            <span class="shrink-0 text-[#7C3AED]">{{ labelOf(evt.type) }}</span>
             <span class="truncate text-zinc-400">{{ evt.agent || evt.node || evt.mode || '' }}</span>
           </div>
         </div>
@@ -462,7 +462,7 @@ async function executeGraph() {
           v-if="agentsLoading"
           class="flex items-center justify-center gap-2 rounded-xl border border-white/[0.06] bg-[#141420] py-12 text-xs text-zinc-500"
         >
-          <Loader2 class="h-4 w-4 animate-spin text-[#FF4906]" />
+          <Loader2 class="h-4 w-4 animate-spin text-[#4F46E5]" />
           正在加载 Agent 列表…
         </div>
 
@@ -487,7 +487,7 @@ async function executeGraph() {
             cn(
               'w-full rounded-xl border p-4 text-left transition-all',
               selectedAgent === agent.id
-                ? 'border-[#FF4906]/30 bg-[#FF4906]/5'
+                ? 'border-[#4F46E5]/30 bg-[#4F46E5]/5'
                 : 'border-white/[0.06] bg-[#141420] hover:border-white/[0.12]'
             )
           "

@@ -18,7 +18,7 @@ defineProps<{ product: Product }>();
       <h4 class="text-sm font-medium text-white truncate">{{ product.name }}</h4>
       <p class="mt-0.5 text-xs text-zinc-500">{{ product.shop }}</p>
       <div class="mt-1.5 flex items-center gap-2">
-        <span class="text-sm font-bold text-[#FF4906]">¥{{ product.price }}</span>
+        <span class="text-sm font-bold text-[#4F46E5]">¥{{ product.price }}</span>
         <span class="text-xs text-zinc-600 line-through">¥{{ product.originalPrice }}</span>
         <span class="rounded bg-emerald-500/10 px-1.5 py-0.5 text-[10px] text-emerald-400">
           {{ Math.round((1 - product.price / product.originalPrice) * 100) }}% OFF

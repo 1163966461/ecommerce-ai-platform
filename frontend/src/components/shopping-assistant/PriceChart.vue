@@ -40,15 +40,15 @@ const lastPoint = computed(() => points.value[points.value.length - 1]);
   <svg v-if="data.length > 0" viewBox="0 0 200 80" class="h-20 w-full">
     <defs>
       <linearGradient id="priceGradient" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0%" stop-color="#FF4906" stop-opacity="0.3" />
-        <stop offset="100%" stop-color="#FF4906" stop-opacity="0" />
+        <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.3" />
+        <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
       </linearGradient>
     </defs>
     <!-- 面积 -->
     <path :d="areaD" fill="url(#priceGradient)" />
     <!-- 折线 -->
-    <path :d="pathD" fill="none" stroke="#FF4906" stroke-width="2" stroke-linecap="round" />
+    <path :d="pathD" fill="none" stroke="#4F46E5" stroke-width="2" stroke-linecap="round" />
     <!-- 当前价标记点 -->
-    <circle :cx="lastPoint.x" :cy="lastPoint.y" r="3" fill="#FF4906" />
+    <circle :cx="lastPoint.x" :cy="lastPoint.y" r="3" fill="#4F46E5" />
   </svg>
 </template>

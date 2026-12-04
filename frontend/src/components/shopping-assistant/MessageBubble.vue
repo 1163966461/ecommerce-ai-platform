@@ -21,11 +21,11 @@ const formatTime = (timestamp: string) =>
       :class="
         cn(
           'flex h-8 w-8 shrink-0 items-center justify-center rounded-full',
-          isUser ? 'bg-[#FF4906]/20' : 'bg-blue-500/20'
+          isUser ? 'bg-[#4F46E5]/20' : 'bg-blue-500/20'
         )
       "
     >
-      <User v-if="isUser" class="h-4 w-4 text-[#FF4906]" />
+      <User v-if="isUser" class="h-4 w-4 text-[#4F46E5]" />
       <Bot v-else class="h-4 w-4 text-blue-400" />
     </div>
     <div :class="cn('max-w-[70%] space-y-3', isUser && 'items-end')">
@@ -33,7 +33,7 @@ const formatTime = (timestamp: string) =>
         :class="
           cn(
             'rounded-2xl px-4 py-3 text-sm leading-relaxed',
-            isUser ? 'bg-[#FF4906] text-white' : 'bg-[#1E1E2E] text-zinc-200 border border-white/[0.06]'
+            isUser ? 'bg-[#4F46E5] text-white' : 'bg-[#1E1E2E] text-zinc-200 border border-white/[0.06]'
           )
         "
       >

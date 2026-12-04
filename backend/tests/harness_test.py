@@ -39,9 +39,9 @@ def check(name: str, cond: bool, detail: str = ""):
 
 PRODUCT = {
     "id": "p001",
-    "name": "快手精选 无线蓝牙耳机 Pro",
+    "name": "平台精选 无线蓝牙耳机 Pro",
     "category": "数码配件",
-    "brand": "快手精选",
+    "brand": "平台精选",
     "price": 199,
     "originalPrice": 399,
     "rating": 4.8,

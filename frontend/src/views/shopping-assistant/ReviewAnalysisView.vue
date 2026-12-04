@@ -97,7 +97,7 @@ const analysisData = computed<ReviewAnalysis>(
             cn(
               'flex shrink-0 items-center gap-2 rounded-xl border px-4 py-2.5 text-sm transition-all',
               selectedProduct === p.id
-                ? 'border-[#FF4906]/30 bg-[#FF4906]/5 text-white'
+                ? 'border-[#4F46E5]/30 bg-[#4F46E5]/5 text-white'
                 : 'border-white/[0.06] bg-[#141420] text-zinc-400 hover:border-white/[0.12]'
             )
           "
@@ -113,7 +113,7 @@ const analysisData = computed<ReviewAnalysis>(
         v-if="detailLoading"
         class="flex flex-col items-center justify-center rounded-xl border border-white/[0.06] bg-[#141420] py-20"
       >
-        <span class="h-8 w-8 animate-spin rounded-full border-2 border-[#FF4906]/30 border-t-[#FF4906]" />
+        <span class="h-8 w-8 animate-spin rounded-full border-2 border-[#4F46E5]/30 border-t-[#4F46E5]" />
         <p class="mt-4 text-sm text-zinc-500">正在加载评价与 AI 分析…</p>
       </div>
 
@@ -133,7 +133,7 @@ const analysisData = computed<ReviewAnalysis>(
           <!-- Sentiment Distribution -->
           <div class="rounded-xl border border-white/[0.06] bg-[#141420] p-5">
             <h3 class="mb-4 flex items-center gap-2 text-sm font-medium text-white">
-              <BarChart3 class="h-4 w-4 text-[#FF4906]" />
+              <BarChart3 class="h-4 w-4 text-[#4F46E5]" />
               情感分布
             </h3>
             <SentimentBar

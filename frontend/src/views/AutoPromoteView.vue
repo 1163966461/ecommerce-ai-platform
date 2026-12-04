@@ -149,7 +149,7 @@ const planSummary = computed(() => {
                   cn(
                     'flex w-full items-center gap-3 rounded-lg border p-3 text-left transition-all',
                     selectedProduct === p.id
-                      ? 'border-[#FF4906]/30 bg-[#FF4906]/5'
+                      ? 'border-[#4F46E5]/30 bg-[#4F46E5]/5'
                       : 'border-white/[0.04] hover:border-white/[0.08]'
                   )
                 "
@@ -162,7 +162,7 @@ const planSummary = computed(() => {
                     {{ p.category }} | 月销 {{ (p.salesCount / 10000).toFixed(1) }}万
                   </p>
                 </div>
-                <span class="text-xs font-bold text-[#FF4906]">¥{{ p.price }}</span>
+                <span class="text-xs font-bold text-[#4F46E5]">¥{{ p.price }}</span>
               </button>
             </div>
           </div>
@@ -176,7 +176,7 @@ const planSummary = computed(() => {
                 <input
                   type="number"
                   :value="budget"
-                  class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white focus:border-[#FF4906]/50 focus:outline-none"
+                  class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white focus:border-[#4F46E5]/50 focus:outline-none"
                   @input="handleBudgetInput"
                 />
               </div>
@@ -189,7 +189,7 @@ const planSummary = computed(() => {
                     cn(
                       'flex-1 rounded-lg border py-2 text-xs transition-all',
                       budget === v
-                        ? 'border-[#FF4906]/30 bg-[#FF4906]/10 text-[#FF4906]'
+                        ? 'border-[#4F46E5]/30 bg-[#4F46E5]/10 text-[#4F46E5]'
                         : 'border-white/[0.06] text-zinc-500 hover:border-white/[0.12]'
                     )
                   "
@@ -210,7 +210,7 @@ const planSummary = computed(() => {
                 'flex w-full items-center justify-center gap-2 rounded-xl py-4 text-sm font-semibold transition-all',
                 isRunning || !selectedProduct
                   ? 'bg-zinc-800 text-zinc-500 cursor-not-allowed'
-                  : 'bg-gradient-to-r from-[#FF4906] to-[#FF7A3D] text-white hover:shadow-[0_4px_24px_rgba(255,73,6,0.3)]'
+                  : 'bg-gradient-to-r from-[#4F46E5] to-[#7C3AED] text-white hover:shadow-[0_4px_24px_rgba(79,70,229,0.3)]'
               )
             "
             @click="handleStart"

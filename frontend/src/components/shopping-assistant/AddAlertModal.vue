@@ -44,7 +44,7 @@ const confirm = () => {
           <label class="mb-1.5 block text-sm text-zinc-400">选择商品</label>
           <select
             :value="selectedProduct"
-            class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white focus:border-[#FF4906]/50 focus:outline-none"
+            class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white focus:border-[#4F46E5]/50 focus:outline-none"
             @change="onProductChange"
           >
             <option v-for="p in products" :key="p.id" :value="p.id">{{ p.name }} - ¥{{ p.price }}</option>
@@ -57,13 +57,13 @@ const confirm = () => {
             type="number"
             :value="targetPrice"
             placeholder="输入期望降价到的价格"
-            class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-[#FF4906]/50 focus:outline-none"
+            class="w-full rounded-lg border border-white/[0.08] bg-[#1E1E2E] px-3 py-2.5 text-sm text-white placeholder:text-zinc-600 focus:border-[#4F46E5]/50 focus:outline-none"
             @input="onPriceInput"
           />
         </div>
 
         <button
-          class="w-full rounded-lg bg-[#FF4906] py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#E64005]"
+          class="w-full rounded-lg bg-[#4F46E5] py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#4338CA]"
           @click="confirm"
         >
           确认设置

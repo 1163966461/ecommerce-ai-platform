@@ -101,7 +101,7 @@ const alertDiscount = (alert: PriceAlert) =>
         </div>
       </div>
       <button
-        class="flex items-center gap-2 rounded-lg bg-[#FF4906] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#E64005]"
+        class="flex items-center gap-2 rounded-lg bg-[#4F46E5] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#4338CA]"
         @click="showModal = true"
       >
         <Plus class="h-4 w-4" />
@@ -158,7 +158,7 @@ const alertDiscount = (alert: PriceAlert) =>
                 <div>
                   <h3 class="text-sm font-medium text-white">{{ alert.productName }}</h3>
                   <div class="mt-2 flex items-center gap-3">
-                    <span class="text-lg font-bold text-[#FF4906]">¥{{ alert.currentPrice }}</span>
+                    <span class="text-lg font-bold text-[#4F46E5]">¥{{ alert.currentPrice }}</span>
                     <span class="text-xs text-zinc-600 line-through">
                       ¥{{ alert.historyPrices[0]?.price || alert.currentPrice }}
                     </span>
